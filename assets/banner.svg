@@ -78,7 +78,7 @@
   <rect class="c4" x="2" y="-22" width="12" height="26" fill="#ff7a1a"/></g>
   </g>
   <g transform="translate(64,374)" style="font:600 13px ui-monospace,'SFMono-Regular','JetBrains Mono',Consolas,Menlo,monospace;letter-spacing:2px">
-    <text fill="#7d8590">ECSE @ VIT CHENNAI '29  <tspan fill="#ff7a1a">·</tspan>  FOUNDER'S OFFICE @ SENTRIX ROBOTICS  <tspan fill="#ff7a1a">·</tspan>  CO-FOUNDER, DIESELHEAD</text>
+    <text fill="#7d8590">ECSE @ VIT CHENNAI '29  <tspan fill="#ff7a1a">·</tspan>    <tspan fill="#ff7a1a">·</tspan>  CO-FOUNDER, DIESELHEAD</text>
   </g>
   <rect x="0.5" y="0.5" width="1279" height="399" rx="18" fill="none" stroke="#1d2430"/>
 </g>
