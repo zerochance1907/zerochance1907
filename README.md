@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" width="100%" alt="Sharva Jadhav: robot learning, voice agents and coding agents. ECSE at VIT Chennai, class of 2029. Co-founder, DieselHead."/>
 </p>
 
-I'm an Electronics and Computer Engineering student at VIT Chennai (class of 2029) and co-founder of DieselHead. I work on robot learning, Hinglish voice agents, and tools that check what coding agents actually did.
+I'm an Electrical and Computer Engineering student at VIT Chennai (class of 2029) and co-founder of DieselHead. I work on robot learning, Hinglish voice agents, and tools that check what coding agents actually did.
 
 ## Projects
 
