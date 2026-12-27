@@ -65,10 +65,10 @@
   <text clip-path="url(#k0)" x="0" y="0" textLength="735.0" lengthAdjust="spacingAndGlyphs" class="ty">training robot arms with RL, live in your browser</text>
   <rect class="c0" x="2" y="-22" width="12" height="26" fill="#ff7a1a"/>
   <clipPath id="k1"><rect class="r1" x="0" y="-30" width="647.0" height="44"/></clipPath>
-  <text clip-path="url(#k1)" x="0" y="0" textLength="645.0" lengthAdjust="spacingAndGlyphs" class="ty">building voice agents that answer the phone</text>
+  <text clip-path="url(#k1)" x="0" y="0" textLength="645.0" lengthAdjust="spacingAndGlyphs" class="ty">building voice agents that chat in Hinglish</text>
   <rect class="c1" x="2" y="-22" width="12" height="26" fill="#ff7a1a"/>
   <clipPath id="k2"><rect class="r2" x="0" y="-30" width="692.0" height="44"/></clipPath>
-  <text clip-path="url(#k2)" x="0" y="0" textLength="690.0" lengthAdjust="spacingAndGlyphs" class="ty">running a team of Claude Code agents that ship</text>
+  <text clip-path="url(#k2)" x="0" y="0" textLength="690.0" lengthAdjust="spacingAndGlyphs" class="ty">running teams of coding agents that make tools</text>
   <rect class="c2" x="2" y="-22" width="12" height="26" fill="#ff7a1a"/>
   <clipPath id="k3"><rect class="r3" x="0" y="-30" width="692.0" height="44"/></clipPath>
   <text clip-path="url(#k3)" x="0" y="0" textLength="690.0" lengthAdjust="spacingAndGlyphs" class="ty">turning landmark AI papers into playable demos</text>
@@ -78,7 +78,7 @@
   <rect class="c4" x="2" y="-22" width="12" height="26" fill="#ff7a1a"/></g>
   </g>
   <g transform="translate(64,374)" style="font:600 13px ui-monospace,'SFMono-Regular','JetBrains Mono',Consolas,Menlo,monospace;letter-spacing:2px">
-    <text fill="#7d8590">ECSE @ VIT CHENNAI '29  <tspan fill="#ff7a1a">·</tspan>    <tspan fill="#ff7a1a">·</tspan>  CO-FOUNDER, DIESELHEAD</text>
+    <text fill="#7d8590">ECSE @ VIT CHENNAI '29  <tspan fill="#ff7a1a">·</tspan>  CO-FOUNDER, DIESELHEAD</text>
   </g>
   <rect x="0.5" y="0.5" width="1279" height="399" rx="18" fill="none" stroke="#1d2430"/>
 </g>

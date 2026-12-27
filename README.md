@@ -1,54 +1,47 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Sharva Jadhav — training robot arms with RL, building voice agents, running teams of coding agents"/>
+  <img src="assets/banner.svg" width="100%" alt="Sharva Jadhav: robot learning, voice agents and coding agents. ECSE at VIT Chennai, class of 2029. Co-founder, DieselHead."/>
 </p>
 
-<p align="center">
-  <img src="assets/whoami.svg" width="100%" alt="whoami: Sharva Jadhav, ECSE @ VIT Chennai '29. Founder's Office @ Sentrix Robotics. Co-founder @ DieselHead. Focus: voice agents, reinforcement learning, multi-agent systems, robotics."/>
-</p>
+I'm an Electronics and Computer Engineering student at VIT Chennai (class of 2029) and co-founder of DieselHead. I work on robot learning, Hinglish voice agents, and tools that check what coding agents actually did.
 
-<br/>
+## Projects
 
-<img src="assets/h-shipped.svg" width="100%" alt="01 Shipped"/>
+### [Arm Playground](https://github.com/zerochance1907/arm-playground) · [live demo](https://zerochance1907.github.io/arm-playground/)
 
-<p align="center">
-  <a href="https://zerochance1907.github.io/arm-playground/"><img src="assets/card-arm.svg" width="49%" alt="Arm Playground — RL robot arm live in the browser"/></a>
-  <a href="https://github.com/zerochance1907/agent-forge"><img src="assets/card-forge.svg" width="49%" alt="Agent Forge — autonomous team of Claude Code agents"/></a>
-</p>
-<p align="center">
-  <a href="https://zerochance1907.github.io/paper-playground/"><img src="assets/card-paper.svg" width="49%" alt="Paper → Playground — AI papers as interactive demos"/></a>
-  <a href="https://github.com/zerochance1907/forgejury"><img src="assets/card-jury.svg" width="49%" alt="Forgejury — a lie detector for AI coding agents"/></a>
-</p>
-<p align="center">
-  <a href="https://zerochance1907.github.io/emberwild/"><img src="assets/card-ember.svg" width="49%" alt="Emberwild — creature-bonding RPG in the browser"/></a>
-  <a href="https://github.com/zerochance1907/skyharbor"><img src="assets/card-sky.svg" width="49%" alt="Skyharbor — low-poly airship trading game, in progress"/></a>
-</p>
+A simulated 4-joint robot arm, trained in PyTorch, running live in your browser. Drag the target or shove the arm and it recovers.
 
-<br/>
+- **Result:** delivers the puck in 99.5% of 2,000 random simulated layouts, with the goal 10 to 30 cm away. The scripted controller it learned from managed 95%.
+- **How:** PPO, with imitation learning to get pushing started. A test checks that the browser version matches the PyTorch one to within 1e-6.
 
-<img src="assets/h-stack.svg" width="100%" alt="02 Toolkit"/>
+### [LeadVaani](https://github.com/zerochance1907/leadvaani)
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,ts,js,threejs,html,css,nodejs&theme=dark&perline=8" alt="Python, PyTorch, TypeScript, JavaScript, three.js, HTML, CSS, Node.js"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=aws,githubactions,git,matlab,blender,vscode&theme=dark&perline=8" alt="AWS, GitHub Actions, Git, MATLAB, Blender, VS Code"/>
-</p>
+A studio for building and testing Hinglish voice agents. AI customers call the agent over simulated noisy phone audio, and every call is scored.
 
-<p align="center">
-  <code>reinforcement learning</code> · <code>PPO</code> · <code>voice agents</code> · <code>Claude Code agents</code> · <code>multi-agent orchestration</code> · <code>browser 3D</code> · <code>AI automation</code>
-</p>
+- **Result:** the agent starts speaking 1.1 to 1.6 seconds after you stop, down from 4.7 to 7 seconds.
+- **How:** streamed speech recognition, language model and voice, built on Gnani's speech models.
 
-<br/>
+### [Forgejury](https://github.com/zerochance1907/forgejury) and [Agent Forge](https://github.com/zerochance1907/agent-forge)
 
-<img src="assets/h-activity.svg" width="100%" alt="03 Activity"/>
+Agent Forge runs a team of coding agents that research an idea, debate it, build it three ways and review the result, all through files in git. Forgejury re-runs each build and compares what happened with what the agent claimed.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zerochance1907/zerochance1907/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zerochance1907/zerochance1907/output/snake.svg"/>
-    <img src="https://raw.githubusercontent.com/zerochance1907/zerochance1907/output/snake-dark.svg" width="100%" alt="A snake eating my contribution graph"/>
-  </picture>
-</p>
+- **Result:** three full cycles completed. In the third, Forgejury failed a build that claimed 16 tests when 19 ran.
+- **How:** Python, with every build isolated from the others. Forgejury has no dependencies and is tested on Linux, Windows and macOS.
 
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="End of transmission"/>
-</p>
+### [Paper Playground](https://github.com/zerochance1907/paper-playground) · [open the gallery](https://zerochance1907.github.io/paper-playground/)
+
+13 AI and robotics papers, including attention, diffusion, PPO and NeRF, as small demos that run the core idea in your browser.
+
+### Games
+
+- **[Emberwild](https://github.com/zerochance1907/emberwild)** ([play](https://zerochance1907.github.io/emberwild/)): a creature-bonding RPG in TypeScript and Phaser, with 36 creatures and 79 moves.
+- **[Skyharbor](https://github.com/zerochance1907/skyharbor)** ([play](https://zerochance1907.github.io/skyharbor/)): a 3D airship exploration and trading game.
+- **[Karna](https://github.com/zerochance1907/karna)** ([play](https://zerochance1907.github.io/karna/)): a Mahabharata action game made with Unity.
+
+## Skills, and where to see them
+
+| Area | What I use | See it in |
+|---|---|---|
+| Robot learning | PyTorch, PPO, imitation learning | [Training code](https://github.com/zerochance1907/arm-playground/blob/main/arm/train.py) |
+| Voice agents | Streaming speech, Hindi-English text matching | [LeadVaani server](https://github.com/zerochance1907/leadvaani/blob/main/app.py) |
+| Web apps and backend | Python, FastAPI, React, Docker, GitHub Actions | [14 merged pull requests](https://github.com/Celaidon/Nap-in-a-boat/pulls?q=is%3Apr+author%3Azerochance1907+is%3Amerged) on a team project |
+| Browser games and 3D | TypeScript, three.js, Phaser | [Emberwild](https://github.com/zerochance1907/emberwild), [Skyharbor](https://github.com/zerochance1907/skyharbor) |
